@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add Stage Backup (coming soon) to the Stage Apps site."""
+"""Stage Backup on the Stage Apps site (Mac App Store)."""
 from __future__ import annotations
 
 import html as htmlmod
@@ -10,6 +10,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 IMAGE = "../assets/images/stage-backup-square-1080.png"
+BANNER = "../assets/images/stage-backup-banner-1200x720.png"
+STORE = "https://apple.co/3XL8scV"
 HREF = "stage-backup.html"
 NAME = "Stage Backup"
 LANGS = ["es", "en", "fr", "de", "gl", "ca", "eu"]
@@ -31,8 +33,10 @@ COPY = {
             "Informe de estado de Time Machine (solo lectura): no controla ni sustituye Time Machine.",
             "Prueba de velocidad del disco destino (~48 MB) para detectar pendrives lentos o falsos.",
         ],
-        "soon_h": "Próximamente",
-        "soon_p": "<strong>En breve en la Mac App Store.</strong> Requiere macOS 14 o posterior.",
+        "store_aria": "Stage Backup en la Mac App Store",
+        "store_alt": "Stage Backup — ya en la Mac App Store",
+        "store_lead": "<strong>Ya disponible</strong> en la Mac App Store.",
+        "store_badge": "Descargar Stage Backup en la App Store",
         "icon_alt": "Icono de Stage Backup",
         "footer_links": '<p><a href="compare.html">Ver comparativa</a> · <a href="use-cases.html">Ver casos de uso</a> · <a href="support.html">Soporte</a></p>',
         "nav_home": "Inicio",
@@ -57,10 +61,10 @@ COPY = {
         "disclaimer": "QLab es una marca de Figure 53. Este sitio y estas apps son productos independientes y no están afiliados, respaldados ni patrocinados por Figure 53.",
         "made": "Software independiente · Santiago de Compostela",
         "blurb": "Copias incrementales tranquilas de carpetas en Mac.",
-        "detail": "Protege carpetas concretas con orígenes, destinos e instantáneas. Segundo plano y barra de menús. No sustituye Time Machine. Próximamente en la Mac App Store.",
+        "detail": "Protege carpetas concretas con orígenes, destinos e instantáneas. Segundo plano y barra de menús. No sustituye Time Machine. Disponible en la Mac App Store.",
         "compare_best": "Copias incrementales de carpetas concretas con instantáneas",
         "compare_proto": "Archivos locales / USB",
-        "compare_plat": "macOS 14+ · próximamente",
+        "compare_plat": "macOS 14+",
     },
     "en": {
         "meta": "Calm incremental folder backups on Mac: sources, destinations and snapshots. Does not replace Time Machine.",
@@ -78,8 +82,10 @@ COPY = {
             "Read-only Time Machine status: does not control or replace Time Machine.",
             "Destination disk speed test (~48 MB) to spot slow or fake USB sticks.",
         ],
-        "soon_h": "Coming soon",
-        "soon_p": "<strong>Coming soon to the Mac App Store.</strong> Requires macOS 14 or later.",
+        "store_aria": "Stage Backup on the Mac App Store",
+        "store_alt": "Stage Backup — now on the Mac App Store",
+        "store_lead": "<strong>Available now</strong> on the Mac App Store.",
+        "store_badge": "Download Stage Backup on the App Store",
         "icon_alt": "Stage Backup icon",
         "footer_links": '<p><a href="compare.html">Compare apps</a> · <a href="use-cases.html">Use cases</a> · <a href="support.html">Support</a></p>',
         "nav_home": "Home",
@@ -104,10 +110,10 @@ COPY = {
         "disclaimer": "QLab is a trademark of Figure 53. This site and these apps are independent products and are not affiliated with, endorsed by, or sponsored by Figure 53.",
         "made": "Independent software · Santiago de Compostela",
         "blurb": "Calm incremental folder backups on Mac.",
-        "detail": "Protect specific folders with sources, destinations and snapshots. Background and menu bar. Does not replace Time Machine. Coming soon to the Mac App Store.",
+        "detail": "Protect specific folders with sources, destinations and snapshots. Background and menu bar. Does not replace Time Machine. Available on the Mac App Store.",
         "compare_best": "Incremental backups of specific folders with snapshots",
         "compare_proto": "Local files / USB",
-        "compare_plat": "macOS 14+ · coming soon",
+        "compare_plat": "macOS 14+",
     },
     "fr": {
         "meta": "Sauvegardes incrémentielles discrètes de dossiers sur Mac : sources, destinations et instantanés. Ne remplace pas Time Machine.",
@@ -125,8 +131,10 @@ COPY = {
             "État Time Machine en lecture seule : ne pilote ni ne remplace Time Machine.",
             "Test de vitesse du disque destination (~48 Mo) pour détecter les clés lentes ou fausses.",
         ],
-        "soon_h": "Bientôt",
-        "soon_p": "<strong>Bientôt sur le Mac App Store.</strong> macOS 14 ou plus récent.",
+        "store_aria": "Stage Backup sur le Mac App Store",
+        "store_alt": "Stage Backup — maintenant sur le Mac App Store",
+        "store_lead": "<strong>Disponible</strong> sur le Mac App Store.",
+        "store_badge": "Télécharger Stage Backup sur l’App Store",
         "icon_alt": "Icône Stage Backup",
         "footer_links": '<p><a href="compare.html">Comparatif</a> · <a href="use-cases.html">Cas d’usage</a> · <a href="support.html">Support</a></p>',
         "nav_home": "Accueil",
@@ -151,10 +159,10 @@ COPY = {
         "disclaimer": "QLab est une marque de Figure 53. Ce site et ces apps sont des produits indépendants et ne sont pas affiliés, cautionnés ni sponsorisés par Figure 53.",
         "made": "Logiciel indépendant · Santiago de Compostela",
         "blurb": "Sauvegardes incrémentielles calmes de dossiers sur Mac.",
-        "detail": "Protégez des dossiers précis avec sources, destinations et instantanés. Arrière-plan et barre de menus. Ne remplace pas Time Machine. Bientôt sur le Mac App Store.",
+        "detail": "Protégez des dossiers précis avec sources, destinations et instantanés. Arrière-plan et barre de menus. Ne remplace pas Time Machine. Disponible sur le Mac App Store.",
         "compare_best": "Sauvegardes incrémentielles de dossiers précis avec instantanés",
         "compare_proto": "Fichiers locaux / USB",
-        "compare_plat": "macOS 14+ · bientôt",
+        "compare_plat": "macOS 14+",
     },
     "de": {
         "meta": "Ruhige inkrementelle Ordner-Sicherungen auf dem Mac: Quellen, Ziele und Momentaufnahmen. Ersetzt Time Machine nicht.",
@@ -172,8 +180,10 @@ COPY = {
             "Time-Machine-Status nur lesend: steuert oder ersetzt Time Machine nicht.",
             "Geschwindigkeitstest des Ziel-Laufwerks (~48 MB) gegen langsame oder gefälschte Sticks.",
         ],
-        "soon_h": "Demnächst",
-        "soon_p": "<strong>Demnächst im Mac App Store.</strong> Erfordert macOS 14 oder neuer.",
+        "store_aria": "Stage Backup im Mac App Store",
+        "store_alt": "Stage Backup — jetzt im Mac App Store",
+        "store_lead": "<strong>Jetzt verfügbar</strong> im Mac App Store.",
+        "store_badge": "Stage Backup im App Store laden",
         "icon_alt": "Stage-Backup-Symbol",
         "footer_links": '<p><a href="compare.html">Vergleich</a> · <a href="use-cases.html">Anwendungsfälle</a> · <a href="support.html">Support</a></p>',
         "nav_home": "Start",
@@ -198,10 +208,10 @@ COPY = {
         "disclaimer": "QLab ist eine Marke von Figure 53. Diese Website und Apps sind unabhängige Produkte und nicht mit Figure 53 verbunden, von Figure 53 unterstützt oder gesponsert.",
         "made": "Unabhängige Software · Santiago de Compostela",
         "blurb": "Ruhige inkrementelle Ordner-Backups für Mac.",
-        "detail": "Schützt ausgewählte Ordner mit Quellen, Zielen und Snapshots. Hintergrund und Menüleiste. Ersetzt Time Machine nicht. Demnächst im Mac App Store.",
+        "detail": "Schützt ausgewählte Ordner mit Quellen, Zielen und Snapshots. Hintergrund und Menüleiste. Ersetzt Time Machine nicht. Im Mac App Store verfügbar.",
         "compare_best": "Inkrementelle Sicherung ausgewählter Ordner mit Snapshots",
         "compare_proto": "Lokale Dateien / USB",
-        "compare_plat": "macOS 14+ · demnächst",
+        "compare_plat": "macOS 14+",
     },
     "gl": {
         "meta": "Copias incrementais tranquilas de carpetas concretas no Mac: orixes, destinos e instantáneas. Non substitúe Time Machine.",
@@ -219,8 +229,10 @@ COPY = {
             "Informe de estado de Time Machine (só lectura): non controla nin substitúe Time Machine.",
             "Proba de velocidade do disco destino (~48 MB) para detectar pendrives lentos ou falsos.",
         ],
-        "soon_h": "Proximamente",
-        "soon_p": "<strong>En breve na Mac App Store.</strong> Require macOS 14 ou posterior.",
+        "store_aria": "Stage Backup na Mac App Store",
+        "store_alt": "Stage Backup — xa na Mac App Store",
+        "store_lead": "<strong>Xa dispoñible</strong> na Mac App Store.",
+        "store_badge": "Descargar Stage Backup na App Store",
         "icon_alt": "Icona de Stage Backup",
         "footer_links": '<p><a href="compare.html">Ver comparativa</a> · <a href="use-cases.html">Ver casos de uso</a> · <a href="support.html">Soporte</a></p>',
         "nav_home": "Inicio",
@@ -245,10 +257,10 @@ COPY = {
         "disclaimer": "QLab é unha marca de Figure 53. Este sitio e estas apps son produtos independentes e non están afiliados, respaldados nin patrocinados por Figure 53.",
         "made": "Software independente · Santiago de Compostela",
         "blurb": "Copias incrementais tranquilas de carpetas no Mac.",
-        "detail": "Protexe carpetas concretas con orixes, destinos e instantáneas. Segundo plano e barra de menús. Non substitúe Time Machine. Proximamente na Mac App Store.",
+        "detail": "Protexe carpetas concretas con orixes, destinos e instantáneas. Segundo plano e barra de menús. Non substitúe Time Machine. Dispoñible na Mac App Store.",
         "compare_best": "Copias incrementais de carpetas concretas con instantáneas",
         "compare_proto": "Arquivos locais / USB",
-        "compare_plat": "macOS 14+ · proximamente",
+        "compare_plat": "macOS 14+",
     },
     "ca": {
         "meta": "Còpies incrementals tranquil·les de carpetes concretes al Mac: orígens, destinacions i instantànies. No substitueix Time Machine.",
@@ -266,8 +278,10 @@ COPY = {
             "Informe d’estat de Time Machine (només lectura): no controla ni substitueix Time Machine.",
             "Prova de velocitat del disc de destinació (~48 MB) per detectar llapis lents o falsos.",
         ],
-        "soon_h": "Properament",
-        "soon_p": "<strong>Aviat al Mac App Store.</strong> Requereix macOS 14 o posterior.",
+        "store_aria": "Stage Backup a la Mac App Store",
+        "store_alt": "Stage Backup — ja a la Mac App Store",
+        "store_lead": "<strong>Ja disponible</strong> a la Mac App Store.",
+        "store_badge": "Descarregar Stage Backup a l’App Store",
         "icon_alt": "Icona de Stage Backup",
         "footer_links": '<p><a href="compare.html">Veure comparativa</a> · <a href="use-cases.html">Veure casos d’ús</a> · <a href="support.html">Suport</a></p>',
         "nav_home": "Inici",
@@ -292,10 +306,10 @@ COPY = {
         "disclaimer": "QLab és una marca de Figure 53. Aquest lloc i aquestes apps són productes independents i no estan afiliats, recolzats ni patrocinats per Figure 53.",
         "made": "Programari independent · Santiago de Compostela",
         "blurb": "Còpies incrementals tranquil·les de carpetes al Mac.",
-        "detail": "Protegeix carpetes concretes amb orígens, destinacions i instantànies. Segon pla i barra de menús. No substitueix Time Machine. Properament al Mac App Store.",
+        "detail": "Protegeix carpetes concretes amb orígens, destinacions i instantànies. Segon pla i barra de menús. No substitueix Time Machine. Disponible al Mac App Store.",
         "compare_best": "Còpies incrementals de carpetes concretes amb instantànies",
         "compare_proto": "Fitxers locals / USB",
-        "compare_plat": "macOS 14+ · properament",
+        "compare_plat": "macOS 14+",
     },
     "eu": {
         "meta": "Mac-eko karpeta zehatzen kopia inkremental lasaiak: iturburuak, helmugak eta argazkiak. Ez du Time Machine ordezkatzen.",
@@ -313,8 +327,10 @@ COPY = {
             "Time Machine egoeraren txostena (irakurtzeko soilik): ez du kontrolatzen ez ordezkatzen.",
             "Helmuga-diskoaren abiadura proba (~48 MB) pendrive motel edo faltsuak detektatzeko.",
         ],
-        "soon_h": "Laster",
-        "soon_p": "<strong>Laster Mac App Store-n.</strong> macOS 14 edo berriagoa behar du.",
+        "store_aria": "Stage Backup Mac App Store-n",
+        "store_alt": "Stage Backup — orain Mac App Store-n",
+        "store_lead": "<strong>Orain eskuragarri</strong> Mac App Store-n.",
+        "store_badge": "Deskargatu Stage Backup App Store-n",
         "icon_alt": "Stage Backup ikonoa",
         "footer_links": '<p><a href="compare.html">Ikusi konparaketa</a> · <a href="use-cases.html">Erabilera kasuak</a> · <a href="support.html">Laguntza</a></p>',
         "nav_home": "Hasiera",
@@ -339,10 +355,10 @@ COPY = {
         "disclaimer": "QLab Figure 53-ren marka da. Gune hau eta app hauek produktu independenteak dira eta ez daude Figure 53-rekin afiliatuta, babestuta edo babestuta.",
         "made": "Software independentea · Santiago de Compostela",
         "blurb": "Mac-eko karpeten kopia inkremental lasaiak.",
-        "detail": "Babestu karpeta zehatzak iturburu, helmuga eta argazkiekin. Atzeko planoa eta menu-barra. Ez du Time Machine ordezkatzen. Laster Mac App Store-n.",
+        "detail": "Babestu karpeta zehatzak iturburu, helmuga eta argazkiekin. Atzeko planoa eta menu-barra. Ez du Time Machine ordezkatzen. Mac App Store-n eskuragarri.",
         "compare_best": "Karpeta zehatzen kopia inkrementalak argazkiekin",
         "compare_proto": "Fitxategi lokalak / USB",
-        "compare_plat": "macOS 14+ · laster",
+        "compare_plat": "macOS 14+",
     },
 }
 
@@ -492,6 +508,15 @@ def write_product_page(lang: str) -> None:
         </div>
       </section>
       <section>
+        <div class="wrap">
+          <div class="app-hero-banner" aria-label="{c["store_aria"]}">
+            <a href="{STORE}" target="_blank" rel="noopener noreferrer">
+              <img src="{BANNER}" alt="{c["store_alt"]}" width="1280" height="720" loading="eager" decoding="async">
+            </a>
+          </div>
+        </div>
+      </section>
+      <section>
         <div class="wrap prose">
           <p>{c["lead"]}</p>
           <h2>{c["features_h"]}</h2>
@@ -500,8 +525,9 @@ def write_product_page(lang: str) -> None:
           </ul>
 
           <div class="beta-callout">
-            <h3>{c["soon_h"]}</h3>
-            <p>{c["soon_p"]}</p>
+            <h3>App Store</h3>
+            <p>{c["store_lead"]}</p>
+            <p><a class="store-badge-link" href="{STORE}" target="_blank" rel="noopener noreferrer" aria-label="{c["store_badge"]}"><img src="../assets/images/download-on-the-app-store-en-us-white.svg" alt="Download on the App Store" width="120" height="40" loading="lazy" decoding="async"></a></p>
           </div>
 {c["footer_links"]}
         </div>
@@ -560,9 +586,9 @@ def update_index(lang: str) -> None:
         "name": NAME,
         "blurb": c["blurb"],
         "detail": c["detail"],
-        "soon": True,
         "image": IMAGE,
         "href": HREF,
+        "store": STORE,
     }
     # Insert after Stage Audio Edit if present, else after Multitrack, else append
     names = [a.get("name") for a in apps]
