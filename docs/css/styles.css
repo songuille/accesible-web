@@ -1299,6 +1299,26 @@ section h2 {
   margin: 0.45rem 0;
 }
 
+.macpip-badge {
+  margin: 1.25rem 0 0;
+  opacity: 0.78;
+}
+
+.macpip-badge a {
+  display: inline-block;
+  line-height: 0;
+}
+
+.macpip-badge img {
+  height: 36px;
+  width: auto;
+  display: block;
+}
+
+.macpip-badge a:hover {
+  opacity: 1;
+}
+
 .drive-video-frame {
   margin-top: 1rem;
   border-radius: var(--radius);

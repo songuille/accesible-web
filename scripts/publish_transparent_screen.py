@@ -398,6 +398,11 @@ def build_page(lang):
             <p><a class="store-badge-link" href="{STORE}" target="_blank" rel="noopener noreferrer" aria-label="{htmlmod.escape(c['store_aria'])}"><img src="../assets/images/download-on-the-app-store-en-us-white.svg" alt="Download on the App Store" width="120" height="40" loading="lazy" decoding="async"></a></p>
           </div>
 {c['footer_links']}
+          <p class="macpip-badge">
+            <a href="https://macpip.com/apps/transparent-screen?ref=badge" target="_blank" rel="noopener noreferrer">
+              <img src="https://macpip.com/badge/transparent-screen.svg" height="36" alt="Listed on MacPip" loading="lazy" decoding="async">
+            </a>
+          </p>
         </div>
       </section>
     </main>
